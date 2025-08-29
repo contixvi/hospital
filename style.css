@@ -1,0 +1,29 @@
+
+
+.box1 button{
+    float: right;
+  
+}
+
+.box1 h2{
+    float: left;
+    
+} 
+
+.modal-footer button:hover{
+    cursor: pointer;
+}
+
+h6{
+    text-align: center;
+    color: rgb(179, 32, 24);
+}
+
+.table:nth-child(even){
+    background-color: rgb(121, 125, 129);
+
+}
+
+h2{
+    text-align: center;
+}
